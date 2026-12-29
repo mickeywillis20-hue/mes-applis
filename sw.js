@@ -1,5 +1,5 @@
 // Service worker de la page « mes applis » de Julu : garde la page hors ligne.
-const CACHE_NAME = "julu-mes-applis-v2";
+const CACHE_NAME = "julu-mes-applis-v3";
 
 const ASSETS = [
   "./",
