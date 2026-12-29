@@ -369,7 +369,7 @@
     var s = document.createElement("style");
     s.id = "julu-sauv-style";
     s.textContent = [
-      ".julu-sauv{max-width:720px;margin:22px auto 110px;padding:0 12px;font-family:inherit;color:#1d3557;box-sizing:border-box} eagle",
+      ".julu-sauv{max-width:720px;margin:22px auto 110px;padding:0 12px;font-family:inherit;color:#1d3557;box-sizing:border-box}",
       ".julu-sauv *{box-sizing:border-box}",
       ".julu-sauv-carte{background:linear-gradient(160deg,#eff6ff 0%,#e0efff 100%);border:1px solid #bcd9fb;border-radius:18px;padding:16px 14px;box-shadow:0 4px 14px rgba(59,130,224,.12)}",
       ".julu-sauv h2{margin:0 0 8px;font-size:1.25rem;line-height:1.25;color:#1e4f8a;letter-spacing:-.2px}",
