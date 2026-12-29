@@ -3,7 +3,7 @@
 from pathlib import Path
 
 NOUVEAU = '''  function echapperQ(s) {
-    return String(s).replace(/\\\\/g, "\\\\\\\\").replace(/'/g, "\\'");
+    return String(s).replace(/\\\\/g, "\\\\\\\\").replace(/'/g, String.fromCharCode(92) + "'");
   }
 
   function requete(url, options) {
