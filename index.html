@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3b82e0">
+  <meta name="description" content="Mes applis : tous les liens des applis outils maison de Julu, au même endroit.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Mes applis">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Mes applis · outils maison de Julu</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <style>
+    :root {
+      --bleu: #1e4f8a;
+      --bleu-vif: #3b82e0;
+      --texte: #23323c;
+      --doux: #54718f;
+      --bord: #bcd9fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0 0 44px;
+      font-family: -apple-system, "Segoe UI", Roboto, Helvetica, sans-serif;
+      color: var(--texte);
+      background: linear-gradient(170deg, #eaf4ff 0%, #f5faff 45%, #e8f2ff 100%);
+      line-height: 1.45;
+    }
+    .page { max-width: 640px; margin: 0 auto; padding: 0 14px; }
+    header { padding: 24px 2px 10px; }
+    h1 {
+      margin: 0;
+      font-size: 1.85rem;
+      line-height: 1.15;
+      color: var(--bleu);
+      letter-spacing: -0.3px;
+    }
+    .sous { margin: 6px 0 0; color: var(--doux); font-size: 0.98rem; }
+    h2 {
+      margin: 26px 0 10px;
+      padding-left: 11px;
+      border-left: 5px solid var(--bleu-vif);
+      font-size: 1.3rem;
+      line-height: 1.25;
+      color: var(--bleu);
+    }
+    .liste { display: flex; flex-direction: column; gap: 12px; }
+    .carte {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 12px;
+      background: #ffffff;
+      border: 1px solid var(--bord);
+      border-radius: 18px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 4px 14px rgba(59, 130, 224, 0.12);
+    }
+    .carte:active { transform: scale(0.985); background: #f4f9ff; }
+    .visuel {
+      flex: 0 0 auto;
+      width: 58px;
+      height: 58px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(30, 79, 138, 0.18);
+    }
+    .visuel svg { display: block; width: 100%; height: 100%; }
+    .nom { display: block; font-size: 1.08rem; font-weight: 800; color: var(--bleu); line-height: 1.25; }
+    .quoi { display: block; margin-top: 2px; font-size: 0.9rem; color: var(--doux); }
+    .astuce {
+      margin-top: 26px;
+      padding: 15px 14px;
+      background: linear-gradient(160deg, #eff6ff 0%, #dfeeff 100%);
+      border: 1px solid var(--bord);
+      border-radius: 18px;
+    }
+    .astuce h2 { margin: 0 0 8px; border: 0; padding: 0; font-size: 1.2rem; }
+    .astuce p { margin: 0 0 8px; font-size: 0.93rem; color: #3d5a80; }
+    .astuce p:last-child { margin-bottom: 0; }
+    .astuce b { color: var(--bleu); }
+    footer { margin-top: 22px; text-align: center; color: var(--doux); font-size: 0.82rem; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Mes applis</h1>
+      <p class="sous">Les outils maison de Julu, tous au même endroit.</p>
+    </header>
+
+    <h2>🏠 La maison et le quotidien</h2>
+    <div class="liste">
+      <a class="carte" href="../travaux-et-entretien/">
+        <span class="visuel" aria-hidden="true">
+          <svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#1c4335"/><path d="M12 30 L30 14 L48 30" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="29" width="24" height="18" rx="3" fill="#ffffff"/><rect x="27" y="36" width="6" height="11" rx="1.5" fill="#1c4335"/></svg>
+        </span>
+        <span>
+          <span class="nom">Travaux et entretien</span>
+          <span class="quoi">la maison de Julu : travaux, budget, artisans et carnet d'entretien</span>
+        </span>
+      </a>
+      <a class="carte" href="../espace-pompe-a-chaleur/">
+        <span class="visuel" aria-hidden="true">
+          <svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#2b6cb0"/><circle cx="30" cy="30" r="13" fill="none" stroke="#ffffff" stroke-width="4.5"/><path d="M30 17 C38 23 38 37 30 43" fill="none" stroke="#bfe0ff" stroke-width="4.5" stroke-linecap="round"/></svg>
+        </span>
+        <span>
+          <span class="nom">Espace pompe à chaleur</span>
+          <span class="quoi">calculer ma PAC et l'atelier de fabrication</span>
+        </span>
+      </a>
+      <a class="carte" href="../planning-repas-julu/">
+        <span class="visuel" aria-hidden="true">
+          <svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#f2f4f1"/><circle cx="30" cy="30" r="17" fill="none" stroke="#3b82e0" stroke-width="4.5"/><circle cx="30" cy="30" r="7" fill="#ffd166"/></svg>
+        </span>
+        <span>
+          <span class="nom">Planning repas</span>
+          <span class="quoi">les repas de la semaine et la liste de courses</span>
+        </span>
+      </a>
+      <a class="carte" href="../journal-du-matin/">
+        <span class="visuel" aria-hidden="true">
+          <svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#93c5fd"/><rect x="14" y="9" width="32" height="42" rx="5" fill="#ffffff"/><circle cx="30" cy="24" r="8" fill="#ffd166"/><rect x="20" y="37" width="20" height="3.4" rx="1.7" fill="#3b82e0"/><rect x="20" y="43" width="20" height="3.4" rx="1.7" fill="#3b82e0"/></svg>
+        </span>
+        <span>
+          <span class="nom">Journal du matin</span>
+          <span class="quoi">météo, nouvelles, mails et choses à faire</span>
+        </span>
+      </a>
+    </div>
+
+    <h2>🎉 Les plaisirs</h2>
+    <div class="liste">
+      <a class="carte" href="../jeux-du-soir/">
+        <span class="visuel" aria-hidden="true">
+          <svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#1c2a6e"/><circle cx="30" cy="30" r="15" fill="#ffe9a8"/><circle cx="36" cy="26" r="13" fill="#1c2a6e"/><circle cx="44" cy="18" r="3" fill="#d6e6ff"/></svg>
+        </span>
+        <span>
+          <span class="nom">Jeux du soir</span>
+          <span class="quoi">défi, devinette et bêtises des lutins</span>
+        </span>
+      </a>
+      <a class="carte" href="../listes-cadeaux/">
+        <span class="visuel" aria-hidden="true">
+          <svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#b9d9fb"/><rect x="14" y="26" width="32" height="22" rx="3" fill="#ffffff"/><rect x="11" y="19" width="38" height="9" rx="3" fill="#ffffff"/><rect x="27" y="19" width="6" height="29" fill="#3b82e0"/><ellipse cx="24" cy="15" rx="7" ry="5" fill="none" stroke="#3b82e0" stroke-width="3"/><ellipse cx="36" cy="15" rx="7" ry="5" fill="none" stroke="#3b82e0" stroke-width="3"/></svg>
+        </span>
+        <span>
+          <span class="nom">Listes de cadeaux</span>
+          <span class="quoi">Noël et anniversaires</span>
+        </span>
+      </a>
+    </div>
+
+    <div class="astuce">
+      <h2>📲 Mettre une appli sur l'écran d'accueil</h2>
+      <p>Dans Chrome : ouvre l'appli, touche le menu <b>⋮</b> en haut à droite, puis <b>« Installer l'application »</b> (ou <b>« Ajouter à l'écran d'accueil »</b>).</p>
+      <p>Chaque appli s'ouvre en plein écran et marche <b>hors ligne</b>. Les données restent dans le téléphone.</p>
+    </div>
+
+    <footer>Les outils maison de Julu · garde cette page en favori</footer>
+  </div>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./sw.js").catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
