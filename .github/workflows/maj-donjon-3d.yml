@@ -1,0 +1,31 @@
+name: Maj carte donjon dynamique
+
+on:
+  push:
+    paths:
+      - '.github/workflows/maj-donjon-3d.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperer le patch
+        run: |
+          set -e
+          curl -fsSL --retry 3 -m 30 -o /tmp/maj.patch https://paste.c-net.org/MilesPresumed
+          echo 'fdc58ddf167ebb1e0d4392cefe52f6318502f3a98a1a4e0be8f83b6f446c416c  /tmp/maj.patch' | sha256sum -c -
+      - name: Appliquer le patch
+        run: |
+          set -e
+          git apply /tmp/maj.patch
+          git rm -q .github/workflows/maj-donjon-3d.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Donjon Dynamique passe en 3D sur la page Mes applis'
+          git push
