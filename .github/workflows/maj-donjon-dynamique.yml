@@ -1,0 +1,31 @@
+name: Maj donjon dynamique
+
+on:
+  push:
+    paths:
+      - '.github/workflows/maj-donjon-dynamique.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperer le patch
+        run: |
+          set -e
+          curl -fsSL --retry 3 -m 60 -o /tmp/maj.patch https://paste.c-net.org/StretchPeyton
+          echo '24e5d9d9986a3fcc71a697cba1455cf6c87cd7d94375fcd36ebc37df59f9e3a1  /tmp/maj.patch' | sha256sum -c -
+      - name: Appliquer le patch
+        run: |
+          set -e
+          git apply /tmp/maj.patch
+          git rm -q .github/workflows/maj-donjon-dynamique.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Ajoute Donjon Dynamique sur la page Mes applis'
+          git push
