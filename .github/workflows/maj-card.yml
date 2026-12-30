@@ -1,0 +1,28 @@
+name: maj-card
+on: push
+permissions:
+  contents: write
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Maj
+        run: |
+          set -e
+          python3 - <<'PYEOF'
+          p='index.html'; s=open(p,encoding='utf-8').read()
+          old='donjon 3D \u00e0 explorer et \u00e0 \u00e9diter : chevalier, ch\u00e2teau, monstres, cl\u00e9s, coffres, pi\u00e8ges, boss et lanternes color\u00e9es'
+          new='plateau de donjon 3D vu de haut \u00e0 explorer et \u00e0 \u00e9diter : dalles de pierre, murs, torches, chevalier, monstres, cl\u00e9s, coffres, pi\u00e8ges et deux boss'
+          assert old in s
+          open(p,'w',encoding='utf-8').write(s.replace(old,new))
+          p='sw.js'; s=open(p,encoding='utf-8').read()
+          open(p,'w',encoding='utf-8').write(s.replace('julu-mes-applis-v5','julu-mes-applis-v6'))
+          PYEOF
+          rm -f .github/workflows/maj-card.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Met a jour la carte Donjon Dynamique (plateau 3D vu de haut)'
+          git push
